@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>jsp-servlet-jdbc-mysql-crud-expense</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>ExpenseForm.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>ExpenseList.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+ 
+  <error-page>
+     <exception-type>java.lang.Exception</exception-type>
+     <location>/error.jsp</location>
+  </error-page>
+  <servlet>
+    <servlet-name>ExpenseServlet</servlet-name>
+    <servlet-class>net.java.expensetracker.web.ExpenseServlet</servlet-class>
+</servlet>
+
+
+
+<servlet>
+    <servlet-name>SaveExpenseServlet</servlet-name>
+    <servlet-class>net.java.expensetracker.web.SaveExpenseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SaveExpenseServlet</servlet-name>
+    <url-pattern>/SaveExpense</url-pattern>
+</servlet-mapping>
+
+  
+    <servlet>
+        <servlet-name>NewServlet</servlet-name>
+        <servlet-class>usermanagement.NewServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>NewServlet</servlet-name>
+        <url-pattern>/new</url-pattern>
+    </servlet-mapping>
+  
+
+</web-app>
